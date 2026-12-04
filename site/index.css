@@ -1,16 +1,13 @@
-:root {
-    --fg-col: #fafafa;
-    --bg-col: #171717;
+@import url('https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Questrial&display=swap');
 
-    @media (prefers-color-scheme: light) {
-        --bg-col: #fafafa;
-        --fg-col: #171717;
-    }
+:root {
+    --fg-col: #ff00ff;
+    --bg-col: #00ffff;
 }
 
 :root,
 a {
-    font-family: "Poppins", sans-serif;
+    font-family: "Questrial", sans-serif;
     color: var(--fg-col);
     text-decoration: none;
     text-wrap-mode: wrap;
@@ -19,6 +16,10 @@ a {
 
 h1 {
     font-size: 3vw;
+}
+
+h1, h2 {
+    font-family: "Abril Fatface", serif;
 }
 
 a {
@@ -32,7 +33,7 @@ a {
 a {
     display: inline-block;
     padding-bottom: 2px;
-    background-image: url("/assets/icon.png");
+    background-image: url("/assets/neologo.png");
     background-position: 0 100%;
     background-size: 0% 2px;
     background-repeat: no-repeat;
