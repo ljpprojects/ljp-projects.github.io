@@ -17,33 +17,34 @@
     <link rel="mask-icon" href="/assets/neologo.svg" sizes="any" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/assets/neologo.svg" sizes="any" type="image/svg+xml" />
     <title>ljpprojects</title>
+
+    <style>
+        @keyframes spin {
+            0% {
+                transform: rotate(360deg) scale(0.75)
+            }
+
+            50% {
+                transform: rotate(180deg) scale(1.25);
+            }
+
+            100% {
+                transform: rotate(0deg) scale(0.75)
+            }
+        }
+
+        .lmnop,
+        .lmnop * {
+            animation: spin 45s linear infinite;
+        }
+    </style>
 </head>
 
 <body>
     <section id="header">
         <img src="/assets/neologo.svg" id="logo" />
         <h1>ljpprojects</h1>
-        <audio src="/assets/sound/lmnop/Escape.mp3" id="audio" loop />
-        <style>
-            @keyframes spin {
-                0% {
-                    transform: rotate(360deg) scale(0.75)
-                }
-
-                50% {
-                    transform: rotate(180deg) scale(1.25);
-                }
-
-                100% {
-                    transform: rotate(0deg) scale(0.75)
-                }
-            }
-
-            .lmnop,
-            .lmnop * {
-                animation: spin 45s linear infinite;
-            }
-        </style>
+        <audio src="/assets/sound/lmnop/Escape.mp3" id="audio" loop></audio>
         <script>
             const logo = document.getElementById("logo");
             const audio = document.getElementById("audio");
@@ -59,7 +60,24 @@
             The guy in the logo is Ragdan Kavacem, he is worshipped in the Isles
             of Danevaarg, on the island of Varda. He is very important. He is
             the god of chance, thus the dice head. He has a full form, I just
-            can't be bothered to show it.
+            can't be bothered to show it. To quote myself:
+        </p>
+        <p style="text-indent: 1em">
+            <i>
+                Ragdan Kavacem comes from the Islands of the Danevaarg. The
+                sculpture is a physical manifestation of the god that they
+                worship on the island of Varda. The Vardaic manuscripts do not
+                define how Ragdan Kavacem looks in the earthly word, but
+                Vardaists seeked to create a form that they could worship. They
+                decided on the dice for a head, as Ragdan Kavacem, being all
+                powerful, controls chance itself. They gave it horns, as a
+                representation of its power. They inscribed into its body the
+                Vardaic rune for God. They placed eyes on its stubby hands to
+                show the all-seeing nature of Ragdan Kavacem. And finally, they
+                gave it a tail, as per the verse in the Vardaic Manuscript,
+                “And the tail of Ragdan came down upon us, and shaped the world
+                to its will.”
+            </i>
         </p>
         <p>
             I also have heard that summers in the Isles of Danevaarg aren't as
@@ -80,10 +98,10 @@
         <ul>
             <li>
                 <h3>
-                    <a class="un" href="https://dev.hdc.ljpprojects.org">Hot Dog Clicker v3</a>
+                    <a class="un" href="https://dev.hdc.ljpprojects.org">Hot Dog Clicker 1</a>
                 </h3>
                 <p style="text-indent: 1em">
-                    The ORIGINAL Hot Dog clicker.
+                    The hosted version here is HDC1 v3, but HDC1 v3.1 is in the works.
                 </p>
             </li>
             <li>
@@ -103,8 +121,9 @@
                     </a>
                 </h3>
                 <p style="text-indent: 1em">
-                    This is the first EVER "version" of Hot Dog Clicker. It is
-                    from year 5, so do NOT get your hopes up.
+                    This is the first EVER "version" of Hot Dog Clicker. I made
+                    this in year 5, so do NOT get your hopes up, it is
+                    incredibly primitive.
                 </p>
             </li>
             <li>
@@ -117,6 +136,48 @@
                 </p>
             </li>
         </ul>
+        <h2>HDC2 Progress</h2>
+        <p>
+            Progress is becoming slower on HDC2, primarily because of new
+            features I have begun implementing in HDC1 (some of which are for
+            better gameplay and some of which are for easier development in
+            future).
+        </p>
+        <p>
+            The new features in question for HDC1 are:
+        </p>
+        <ul>
+            <li>
+                <p>
+                    Splitting up shared code between HDC1 & HDC2 (like
+                    controller logic) into their own libraries
+                </p>
+            </li>
+            <li>
+                <p>
+                    Making HDC1 controllable by not just HDC2 but theoretically
+                    any custom controller
+                </p>
+            </li>
+            <li>
+                <p>
+                    Adding a D&MMS (Debt and Money Management System), which
+                    will be present in HDC2 in some form also
+                </p>
+            </li>
+            <li>
+                <p>
+                    Preparing for an actual production release of HDC1 v3.1,
+                    the version with these new features (v3 technically never
+                    made it past beta)
+                </p>
+            </li>
+        </ul>
+        <p>
+            But for now, expect little to now progress on HDC2, as HDC1 is my
+            current focus.
+        </p>
+        <hr />
         <p>
             I also have an idea of what I could do for HDC3, and it would EASILY
             be the most unique instalment in the trilogy (but it will still be
